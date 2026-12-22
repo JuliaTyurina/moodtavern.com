@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" overflow="visible" style="display: block;" width="178.2" height="217.8" viewBox="0 0 178.2 217.8" fill="none">
+  <!-- 54 columns and 76 staggered rows, built from one pair of dots. -->
+  <defs>
+    <g id="pair" fill="#3C3734">
+      <circle cx="0.824995" cy="1.650594" r="0.528" />
+      <circle cx="2.474995" cy="4.508394" r="0.528" />
+    </g>
+    <g id="cols2">
+      <use href="#pair" />
+      <use href="#pair" x="3.3" />
+    </g>
+    <g id="cols4">
+      <use href="#cols2" />
+      <use href="#cols2" x="6.6" />
+    </g>
+    <g id="cols8">
+      <use href="#cols4" />
+      <use href="#cols4" x="13.2" />
+    </g>
+    <g id="cols16">
+      <use href="#cols8" />
+      <use href="#cols8" x="26.4" />
+    </g>
+    <g id="cols32">
+      <use href="#cols16" />
+      <use href="#cols16" x="52.8" />
+    </g>
+    <g id="rows">
+      <use href="#cols32" x="0" />
+      <use href="#cols16" x="105.6" />
+      <use href="#cols4" x="158.4" />
+      <use href="#cols2" x="171.6" />
+    </g>
+    <g id="rows2">
+      <use href="#rows" />
+      <use href="#rows" y="5.7156" />
+    </g>
+    <g id="rows4">
+      <use href="#rows2" />
+      <use href="#rows2" y="11.4312" />
+    </g>
+    <g id="rows8">
+      <use href="#rows4" />
+      <use href="#rows4" y="22.8624" />
+    </g>
+    <g id="rows16">
+      <use href="#rows8" />
+      <use href="#rows8" y="45.7248" />
+    </g>
+    <g id="rows32">
+      <use href="#rows16" />
+      <use href="#rows16" y="91.4496" />
+    </g>
+  </defs>
+  <use href="#rows32" y="0" />
+  <use href="#rows4" y="182.8992" />
+  <use href="#rows2" y="205.7616" />
+</svg>

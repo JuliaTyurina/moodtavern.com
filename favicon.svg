@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <!-- Site icon from the Figma UI kit, letters outlined. Light browser theme: black square, white M/T (variant A);
+       dark theme: light paper square, black M/T (variant B). -->
+  <style>
+    .bg { fill: #111111; }
+    .fg { fill: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #f4f2ef; }
+      .fg { fill: #111111; }
+    }
+  </style>
+  <rect class="bg" width="120" height="120"/>
+  <path class="fg" d="M50.516 77L49.372 49.808L51.132 49.104L39.164 74.58H36.92L25.524 50.644L25.568 48.048H28.208L39.12 70.796H38.02L48.624 48.048H52.584L54.3 77H50.516ZM22.048 77L23.94 48.048H26.668L25.48 77H22.048ZM62.5727 86.768L59.7567 86.108L70.8887 45.716L73.6167 46.464L62.5727 86.768ZM87.1993 77V48.048H91.0273V77H87.1993ZM76.5513 50.996V48.048H101.719V50.996H76.5513Z"/>
+</svg>

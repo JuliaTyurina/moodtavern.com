@@ -1,0 +1,38 @@
+# MoodTavern — Julia Tyurina
+
+> Julia Tyurina’s personal website. Professional and independent web development projects.
+
+Canonical website: https://moodtavern.com/. Russian website: https://moodtavern.com/ru/. The website contains personal projects, sticker illustrations and notes by Julia Tyurina (Юлия Тюрина).
+
+## English pages
+
+- [Julia Tyurina — Web Developer](https://moodtavern.com/about/): Julia Tyurina’s web development portfolio. Professional experience, completed projects, education and technology stack. Contact: hello@moodtavern.com
+
+- [Sticker Packs for Messaging](https://moodtavern.com/stickers/): A collection of illustrated and text-based stickers for everyday conversations.
+
+- [Notes](https://moodtavern.com/notes/): Notes and publications on Julia Tyurina’s personal website.
+
+## Русские страницы
+
+- [Юлия Тюрина — веб-разработчик](https://moodtavern.com/ru/about/): Портфолио веб-разработчика Юлии Тюриной. Профессиональный опыт, реализованные проекты, образование и технологии. Для связи — hello@moodtavern.com
+
+- [Стикеры для переписки](https://moodtavern.com/ru/stickers/): Коллекция иллюстрированных и текстовых стикеров для повседневной переписки.
+
+- [Заметки](https://moodtavern.com/ru/notes/): Заметки и публикации на личном сайте Юлии Тюриной.
+
+## Notes and articles / Заметки
+
+- [Making time to unwind](https://moodtavern.com/notes/after-work/): A few thoughts on switching off, playing games and leaving room for rest.
+- [После работы — время выдохнуть](https://moodtavern.com/ru/notes/after-work/): Несколько мыслей о том, как переключаться с работы на отдых и оставлять время для игр.
+
+- [Fewer dependencies, more attention to the website](https://moodtavern.com/notes/fewer-dependencies/): Why I chose a straightforward static architecture for this personal website.
+- [Меньше зависимостей, больше внимания к сайту](https://moodtavern.com/ru/notes/fewer-dependencies/): Почему для личного сайта я выбрала простую статическую архитектуру.
+
+- [Stickers grow out of little things](https://moodtavern.com/notes/stickers-from-small-things/): About the small moments and expressions that make people want to send a sticker.
+- [Из маленьких вещей получаются стикеры](https://moodtavern.com/ru/notes/stickers-from-small-things/): О маленьких моментах и выражениях, ради которых хочется отправить стикер.
+
+## Optional
+
+- [Support](https://moodtavern.com/support/)
+
+- [Privacy](https://moodtavern.com/privacy/)
