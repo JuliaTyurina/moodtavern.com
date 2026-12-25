@@ -1,0 +1,1 @@
+import{t as e}from"./modal-window.DZVMzils.js";var t=e(`#donation-dialog`,{focus:`[data-donation-options] a`,closeOnLink:!0});t&&(document.querySelectorAll(`[data-donation-fallback]`).forEach(e=>{e.hidden=!0}),document.querySelectorAll(`[data-donation-open]`).forEach(e=>{e.hidden=!1,e.addEventListener(`click`,n=>{n.preventDefault(),t(e,n)})}));

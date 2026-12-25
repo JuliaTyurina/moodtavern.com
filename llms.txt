@@ -8,7 +8,7 @@ Canonical website: https://moodtavern.com/. Russian website: https://moodtavern.
 
 - [Julia Tyurina — Web Developer](https://moodtavern.com/about/): Julia Tyurina’s web development portfolio. Professional experience, completed projects, education and technology stack. Contact: hello@moodtavern.com
 
-- [Sticker Packs for Messaging](https://moodtavern.com/stickers/): A collection of illustrated and text-based stickers for everyday conversations.
+- [Stickers for Messaging Apps](https://moodtavern.com/stickers/): Free sticker packs for everyday chats: games, cats and short phrases.
 
 - [Notes](https://moodtavern.com/notes/): Notes and publications on Julia Tyurina’s personal website.
 
@@ -16,9 +16,14 @@ Canonical website: https://moodtavern.com/. Russian website: https://moodtavern.
 
 - [Юлия Тюрина — веб-разработчик](https://moodtavern.com/ru/about/): Портфолио веб-разработчика Юлии Тюриной. Профессиональный опыт, реализованные проекты, образование и технологии. Для связи — hello@moodtavern.com
 
-- [Стикеры для переписки](https://moodtavern.com/ru/stickers/): Коллекция иллюстрированных и текстовых стикеров для повседневной переписки.
+- [Стикеры для мессенджеров](https://moodtavern.com/ru/stickers/): Бесплатные наборы стикеров для переписки: игры, коты и короткие фразы.
 
 - [Заметки](https://moodtavern.com/ru/notes/): Заметки и публикации на личном сайте Юлии Тюриной.
+
+## Sticker packs / Наборы стикеров
+
+- [Skyrim Stickers](https://moodtavern.com/stickers/skyrim/): 50 free Skyrim stickers with Russian captions: Khajiit, draugr and Dragonborn reactions.
+- [Стикеры Skyrim](https://moodtavern.com/ru/stickers/skyrim/): 50 бесплатных стикеров по Скайриму: «Сомнительно», «Жду TES 6», «Прячь скуму» и другие фразы.
 
 ## Notes and articles / Заметки
 
