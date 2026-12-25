@@ -1,4 +1,4 @@
-# MoodTavern — Julia Tyurina
+# Mood Tavern — Julia Tyurina
 
 > Julia Tyurina’s personal website. Professional and independent web development projects.
 
